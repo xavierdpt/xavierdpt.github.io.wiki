@@ -2,3 +2,6 @@
 - [Nessus](https://www.sonatype.com/products/vulnerability-scanner)
 - [Kali Linux](https://www.kali.org)
 - [Burp](https://portswigger.net/burp)
+
+YouTube channels
+https://youtube.com/c/BlackHatOfficialYT)
