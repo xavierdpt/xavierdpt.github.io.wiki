@@ -6,6 +6,18 @@
 - [Envoy](https://www.envoyproxy.io)
 - [Consul](https://www.consul.io)
 - [Istio](https://istio.io)
+- [Splunk](https://www.splunk.com)
+- Fluentbit
+Grafana
+Prometheus
+Elastic Search
+Cassandra
+MongoDB
+MySQL
+PostgreSQL
+MariaDB
+Couchbase
+Redis
 
 
 YouTube channels
