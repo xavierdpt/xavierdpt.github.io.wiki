@@ -19,6 +19,39 @@ MariaDB
 Couchbase
 Redis
 
+Microsoft Azure
+AWS
+GCP
+OpenShift
+Open Stack
+
+Docker
+Container.d
+Buildah
+
+Tomcat
+TomEE
+Wildfly
+Glassfish
+
+Java
+Kotlin
+Groovy
+Go
+Rust
+Haskell
+Prolog
+Ocaml
+Python
+
+WebAssembly
+W3C
+
+Panda
+TensorFlow
+
+
+
 
 YouTube channels
 - [Black Hat](https://youtube.com/c/BlackHatOfficialYT)
