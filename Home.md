@@ -4,4 +4,4 @@
 - [Burp](https://portswigger.net/burp)
 
 YouTube channels
-https://youtube.com/c/BlackHatOfficialYT)
+- [Black Hat](https://youtube.com/c/BlackHatOfficialYT)
