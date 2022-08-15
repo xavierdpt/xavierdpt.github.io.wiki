@@ -7,51 +7,51 @@
 - [Consul](https://www.consul.io)
 - [Istio](https://istio.io)
 - [Splunk](https://www.splunk.com)
-- Fluentbit
-Cilium
-Grafana
-Prometheus
-Elastic Search
-Cassandra
-MongoDB
-MySQL
-PostgreSQL
-MariaDB
-Couchbase
-Redis
+- [Fluentbit](https://fluentbit.io)
+- [Cilium]()
+- [Grafana]()
+- [Prometheus]()
+- [Elastic Search]()
+- [Cassandra]()
+- [MongoDB]()
+- [MySQL]()
+- [PostgreSQL]()
+- [MariaDB]()
+- [Couchbase]()
+- [Redis]()
 
-Microsoft Azure
-AWS
-GCP
-OpenShift
-Open Stack
+- [Microsoft Azure]()
+- [AWS]()
+- [GCP]()
+- [OpenShift]()
+- [Open Stack]()
 
-Docker
-Container.d
-Buildah
+- [Docker]()
+- [Container.d]()
+- [Buildah]()
 
-Tomcat
-TomEE
-Wildfly
-Glassfish
+- [Tomcat]()
+- [TomEE]()
+- [Wildfly]()
+- [Glassfish]()
 
-Java
-Kotlin
-Groovy
-Go
-Rust
-Haskell
-Prolog
-Ocaml
-Python
+- [Java]()
+- [Kotlin]()
+- [Groovy]()
+- [Go]()
+- [Rust]()
+- [Haskell]()
+- [Prolog]()
+- [Ocaml]()
+- [Python]()
 
-WebAssembly
-W3C
+- [WebAssembly]()
+- [W3C]()
 
-Panda
-TensorFlow
+- [Panda]()
+- [TensorFlow]()
 
-PowerShell
+- [PowerShell]()
 
 
 YouTube channels
