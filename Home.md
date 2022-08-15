@@ -8,6 +8,7 @@
 - [Istio](https://istio.io)
 - [Splunk](https://www.splunk.com)
 - Fluentbit
+Cilium
 Grafana
 Prometheus
 Elastic Search
@@ -50,7 +51,7 @@ W3C
 Panda
 TensorFlow
 
-
+PowerShell
 
 
 YouTube channels
