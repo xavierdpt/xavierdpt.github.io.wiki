@@ -3,6 +3,7 @@
 - [Kali Linux](https://www.kali.org)
 - [Burp](https://portswigger.net/burp)
   - [Academy](https://portswigger.net/web-security)
+  - [Burp Suite Professional video tutorials](https://portswigger.net/burp/pro/video-tutorials)
 - [Kubernetes](https://kubernetes.io)
 - [Envoy](https://www.envoyproxy.io)
 - [Consul](https://www.consul.io)
