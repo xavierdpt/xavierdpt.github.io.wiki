@@ -2,6 +2,7 @@
 - [Nessus](https://www.sonatype.com/products/vulnerability-scanner)
 - [Kali Linux](https://www.kali.org)
 - [Burp](https://portswigger.net/burp)
+  - [Academy](https://portswigger.net/web-security)
 - [Kubernetes](https://kubernetes.io)
 - [Envoy](https://www.envoyproxy.io)
 - [Consul](https://www.consul.io)
