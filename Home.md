@@ -48,6 +48,24 @@
 - [Panda](https://pandas.pydata.org)
 - [TensorFlow](https://www.tensorflow.org)
 - [PowerShell](https://docs.microsoft.com/en-us/powershell)
+Jenkins
+Selenium
+React
+Angular
+Vue
+Flutter
+Web Components
+OpenSSL
+WebDriver
+sinon
+Node.js
+gulp
+webpack
+babel
+babylon
+D3
+npm
+yarn
 
 
 YouTube channels
