@@ -65,7 +65,7 @@
 - [WebDriver](https://www.w3.org/TR/webdriver)
 - [Sinon.JS](https://sinonjs.org)
 - [Node.js](https://nodejs.org)
-- [gulp.js](https://gulpjs.com9
+- [gulp.js](https://gulpjs.com)
 - [webpack](https://webpack.js.org)
 - [babel](https://babeljs.io)
 - [babylon](https://www.babylonjs.com)
