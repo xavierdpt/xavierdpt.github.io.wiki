@@ -6,8 +6,12 @@
   - [Burp Suite Professional video tutorials](https://portswigger.net/burp/pro/video-tutorials)
 - [Kubernetes](https://kubernetes.io)
 - [Envoy](https://www.envoyproxy.io)
+  - [Envoy Fundamentals](https://academy.tetrate.io/courses/envoy-fundamentals)
 - [Consul](https://www.consul.io)
+  - [Consul Tutorials](https://learn.hashicorp.com/consul)
 - [Istio](https://istio.io)
+  - [Istio Fundamentals](https://academy.tetrate.io/courses/istio-fundamentals)
+  - [Certified Istio Administrator](https://academy.tetrate.io/courses/certified-istio-administrator)
 - [Splunk](https://www.splunk.com)
 - [Fluentbit](https://fluentbit.io)
 - [Cilium](https://cilium.io)
@@ -68,7 +72,15 @@
 - [D3.js](https://d3js.org)
 - [npm](https://www.npmjs.com)
 - [yarn](https://yarnpkg.com)
-
+TerraForm
+Packer
+Vault
+Boundary
+Nomad
+Waypoint
+Vagrant
+HashiCorp Cloud Platform
+- [Java Specification Requests](https://www.jcp.org/en/jsr/overview)
 
 YouTube channels
 - [Black Hat](https://youtube.com/c/BlackHatOfficialYT)
