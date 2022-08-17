@@ -81,6 +81,19 @@ Waypoint
 Vagrant
 HashiCorp Cloud Platform
 - [Java Specification Requests](https://www.jcp.org/en/jsr/overview)
+Three.js
+Coq
+Isabelle
+metamath
+RTSP Realtime Streaming Protocol
+HTTP
+HTTP2
+TCP
+UDP
+IPSec
+DNS
+Squid
+SOCK5
 
 YouTube channels
 - [Black Hat](https://youtube.com/c/BlackHatOfficialYT)
