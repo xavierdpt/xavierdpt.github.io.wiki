@@ -21,6 +21,7 @@
 - [PostgreSQL](https://www.postgresql.org)
 - [MariaDB](https://mariadb.org)
 - [Couchbase](https://www.couchbase.com)
+  - [CouchBase Academy](https://www.couchbase.com/academy)
 - [Redis](https://redis.io)
 - [Microsoft Azure](https://azure.microsoft.com)
 - [AWS](https://aws.amazon.com)
