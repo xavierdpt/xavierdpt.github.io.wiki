@@ -16,6 +16,7 @@
 - [Elastic Search](https://www.elastic.co)
 - [Cassandra](https://cassandra.apache.org)
 - [MongoDB](https://www.mongodb.com)
+  - [MongoDB University](https://university.mongodb.com)
 - [MySQL](https://www.mysql.com)
 - [PostgreSQL](https://www.postgresql.org)
 - [MariaDB](https://mariadb.org)
