@@ -49,24 +49,24 @@
 - [Panda](https://pandas.pydata.org)
 - [TensorFlow](https://www.tensorflow.org)
 - [PowerShell](https://docs.microsoft.com/en-us/powershell)
-Jenkins
-Selenium
-React
-Angular
-Vue
-Flutter
-Web Components
-OpenSSL
-WebDriver
-sinon
-Node.js
-gulp
-webpack
-babel
-babylon
-D3
-npm
-yarn
+- [Jenkins](https://www.jenkins.io)
+- [Selenium](https://www.selenium.dev)
+- [React](https://reactjs.org)
+- [Angular](https://angular.io)
+- [Vue.js](https://vuejs.org)
+- [Flutter](https://flutter.dev)
+- [Web Components](https://www.webcomponents.org)
+- [OpenSSL](https://www.openssl.org)
+- [WebDriver](https://www.w3.org/TR/webdriver)
+- [Sinon.JS](https://sinonjs.org)
+- [Node.js](https://nodejs.org)
+- [gulp.js](https://gulpjs.com9
+- [webpack](https://webpack.js.org)
+- [babel](https://babeljs.io)
+- [babylon](https://www.babylonjs.com)
+- [D3.js](https://d3js.org)
+- [npm](https://www.npmjs.com)
+- [yarn](https://yarnpkg.com)
 
 
 YouTube channels
