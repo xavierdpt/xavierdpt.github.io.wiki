@@ -107,3 +107,6 @@ Less
 
 YouTube channels
 - [Black Hat](https://youtube.com/c/BlackHatOfficialYT)
+
+Blogs in French
+- [Putain de code](https://putaindecode.io)
