@@ -1,6 +1,8 @@
 - [Metasploit](https://www.metasploit.com/)
 - [Nessus](https://www.sonatype.com/products/vulnerability-scanner)
 - [Kali Linux](https://www.kali.org)
+- [MITRE](https://www.mitre.org)
+  - [CVE](https://cve.mitre.org/index.html)
 - [Burp](https://portswigger.net/burp)
   - [Academy](https://portswigger.net/web-security)
   - [Burp Suite Professional video tutorials](https://portswigger.net/burp/pro/video-tutorials)
