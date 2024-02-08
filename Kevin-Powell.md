@@ -4,3 +4,7 @@
 19:02 12 oct 2016
 
 ```html/body/header/div[class="container"]/nav/ul/li/a```
+
+```
+.container { width: 80%; margin: 0 auto; }
+```
