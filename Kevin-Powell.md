@@ -8,3 +8,5 @@
 ```
 .container { width: 80%; margin: 0 auto; }
 ```
+
+If a container has two elements, one is float left, the other is float right, then the container's height becomes 0px.
