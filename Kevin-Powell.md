@@ -7,6 +7,8 @@
 
 ```
 .container { width: 80%; margin: 0 auto; }
+nav { float: right; }
+nav ul { margin: 0; padding:0; list-style: none; }
 ```
 
 If a container has two elements, one is float left, the other is float right, then the container's height becomes 0px.
