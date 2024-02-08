@@ -10,6 +10,7 @@
 nav { float: right; }
 nav ul { margin: 0; padding:0; list-style: none; }
 nav li { display: inline-block; margin-left: 20px; padding-top: 25px; }
+nav a { text-decoration: none; }
 ```
 
 If a container has two elements, one is float left, the other is float right, then the container's height becomes 0px.
