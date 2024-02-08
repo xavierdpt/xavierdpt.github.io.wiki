@@ -18,6 +18,7 @@ nav a:hover { /* ... */ }
 Effect CSS
 ```
 nav li { position: relative; }
+nav a::before { content:''; display: block; height: 5px; width: 100%; background-color: #444; position:absolute; }
 ```
 
 If a container has two elements, one is float left, the other is float right, then the container's height becomes 0px.
