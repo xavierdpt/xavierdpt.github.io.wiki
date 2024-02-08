@@ -10,3 +10,5 @@
 ```
 
 If a container has two elements, one is float left, the other is float right, then the container's height becomes 0px.
+
+One solution: use ``::after { content:''; display: table; clear: both; }`` on the container's parent.
